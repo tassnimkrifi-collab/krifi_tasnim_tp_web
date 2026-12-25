@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV de Tassnim Krifi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="barre" aria-label="Sections du CV">
+    <a href="#formation">Formation</a>
+    <a href="#experience">Expérience</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+    <button type="button" id="theme">Mode sombre</button>
+  </nav>
+
+  <header class="entete">
+    <img src="images/photo.jpg" alt="Photo de Tassnim Krifi">
+    <div>
+      <h1>Tassnim Krifi</h1>
+      <p>Étudiante en Licence Business Intelligence à l’ESEN, La Manouba.</p>
+      <p>Je construis mon parcours vers le métier de Data Analyst (profil junior). Je mets en pratique mes cours à travers des stages et des projets : bases de données SQL, applications Python, modélisation UML et développement web.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="formation">
+      <h2>Formation</h2>
+      <article>
+        <h3>Licence Business Intelligence</h3>
+        <p>ESEN, La Manouba. 2026–2027, 2ème année. Matières étudiées :</p>
+        <ul>
+          <li>Bases de données (modèle entité-association, algèbre relationnelle, SQL)</li>
+          <li>Programmation : Java (POO), C, HTML, CSS, JavaScript</li>
+          <li>UML</li>
+          <li>Réseaux (adressage IP, sous-réseaux) et systèmes d’exploitation</li>
+          <li>Algorithmique et complexité</li>
+          <li>Mathématiques et statistique inférentielle</li>
+          <li>Marketing digital, content marketing</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Certificat DataCamp : Introduction to Oracle SQL</h3>
+        <p>Formation en ligne de 4 heures, terminée le 29 octobre 2026.</p>
+      </article>
+      <article>
+        <h3>Événement « Data Alchimie »</h3>
+        <p>ESENet, ESEN Technopôle Manouba, 25 novembre 2026.</p>
+      </article>
+    </section>
+
+    <section id="experience">
+      <h2>Expérience</h2>
+      <article>
+        <h3>Stagiaire, BIAT</h3>
+        <p>Du 1er au 31 juillet 2026. Découverte du fonctionnement d’un service bancaire et du traitement des données.</p>
+        <ul>
+          <li>Observation du fonctionnement du service et des procédures internes</li>
+          <li>Consultation et extraction de données avec des requêtes SQL</li>
+          <li>Saisie, vérification et contrôle de la qualité des données</li>
+          <li>Organisation de fichiers Excel et création de tableaux de suivi</li>
+          <li>Rédaction d’un rapport ou d’une synthèse pour le tuteur de stage</li>
+          <li>Participation aux réunions du service</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Stagiaire en programmation, EleoneTech</h3>
+        <p>Application de bureau pour gérer des pièces de rechange et leurs alertes.</p>
+      </article>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <div class="competences">
+        <article>
+          <h3>Bases de données</h3>
+          <ul>
+            <li>SQL (Oracle SQL, SQL Server)</li>
+            <li>Modélisation entité-association et schéma relationnel</li>
+            <li>Procédures stockées et vues</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Programmation</h3>
+          <ul>
+            <li>Java (programmation orientée objet)</li>
+            <li>C</li>
+            <li>Python (pandas, scikit-learn, matplotlib, CustomTkinter)</li>
+            <li>HTML, CSS et JavaScript</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Data et outils</h3>
+          <ul>
+            <li>Excel</li>
+            <li>UML (diagrammes de classes et de séquence)</li>
+            <li>Git et GitHub</li>
+          </ul>
+        </article>
+        <article>
+          <h3>À développer</h3>
+          <ul>
+            <li>Statistiques</li>
+            <li>Nettoyage des données</li>
+            <li>Visualisation de données</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <article>
+        <h3>Plateforme étudiante, modélisation UML</h3>
+        <p>Diagrammes de classes (IHM, contrôleur, entité), diagramme de classes global et diagrammes de séquence : réservation de salle, signalement au service technique et assistant intelligent.</p>
+      </article>
+      <article>
+        <h3>Mini-projets web</h3>
+        <p>Sites réalisés en HTML, CSS et JavaScript, déployés avec GitHub Pages.</p>
+        <p><a href="../index.html">Voir tous mes mini-projets</a></p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="liens">
+        <li>LinkedIn : <a href="https://www.linkedin.com/in/krifi-tasnim">krifi-tasnim</a></li>
+        <li>GitHub : <a href="https://github.com/tassimkrifi-collab">tassimkrifi-collab</a></li>
+        <li>E-mail : <a href="mailto:tasnimkrifi22@gmail.com">tasnimkrifi22@gmail.com</a></li>
+      </ul>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" autocomplete="name">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" autocomplete="email">
+        <label for="texte">Message</label>
+        <textarea id="texte" rows="4"></textarea>
+        <button type="submit">Envoyer</button>
+        <p id="retour" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>CV de Tassnim Krifi, TP de programmation web</p>
+  </footer>
+  <button type="button" id="haut" hidden>↑ Haut</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
+

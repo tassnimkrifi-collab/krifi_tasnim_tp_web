@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dar Zitouna, cuisine tunisienne</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="logo" href="#accueil">Dar Zitouna</a>
+    <button type="button" class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">La carte</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation">Réserver</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="accueil">
+      <h1>La cuisine tunisienne, comme à la maison</h1>
+      <p>Des plats mijotés chaque jour à l’huile d’olive.</p>
+      <a class="bouton" href="#reservation">Réserver une table</a>
+    </section>
+
+    <section id="carte" class="section">
+      <h2>La carte</h2>
+      <div class="plats">
+        <article class="plat">
+          <img src="images/brik.png" alt="Illustration d’une brik dorée">
+          <h3>Brik à l’œuf</h3>
+          <p>Thon, œuf et persil. <strong>6 DT</strong></p>
+        </article>
+        <article class="plat">
+          <img src="images/couscous.png" alt="Illustration d’une assiette de couscous">
+          <h3>Couscous à l’agneau</h3>
+          <p>Légumes de saison. <strong>24 DT</strong></p>
+        </article>
+        <article class="plat">
+          <img src="images/makroudh.png" alt="Illustration d’un makroudh aux dattes">
+          <h3>Makroudh</h3>
+          <p>Semoule, dattes et miel. <strong>8 DT</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos" class="section">
+      <h2>À propos</h2>
+      <p>Dar Zitouna est un restaurant imaginaire de Tunis. On y sert des recettes familiales dans une salle calme, autour d’un olivier.</p>
+    </section>
+
+    <section id="reservation" class="section">
+      <h2>Réserver une table</h2>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" autocomplete="name">
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+        <label for="personnes">Nombre de personnes (1 à 12)</label>
+        <input type="number" id="personnes" name="personnes" min="1" max="12">
+        <button type="submit" class="bouton">Réserver</button>
+        <p id="message" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ouvert du mardi au dimanche, de 12 h à 23 h</p>
+    <p>Avenue Habib Bourguiba, Tunis. Téléphone : <a href="tel:+21671000000">+216 71 000 000</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

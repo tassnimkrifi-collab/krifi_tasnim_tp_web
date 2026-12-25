@@ -1,0 +1,37 @@
+:root { --fond: #fdf7f8; --carte: #ffffff; --texte: #2b2233; --accent: #9c3d62; }
+body.sombre { --fond: #1d1824; --carte: #2a2334; --texte: #f3edf7; --accent: #f0a6c0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { font-family: "Segoe UI", Verdana, sans-serif; line-height: 1.7; background: var(--fond); color: var(--texte); }
+h1, h2 { font-family: Georgia, serif; color: var(--accent); line-height: 1.2; }
+a { color: var(--accent); }
+
+.barre { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1.2rem; padding: 0.8rem; background: var(--carte); border-bottom: 2px solid var(--accent); z-index: 1; }
+.barre a { text-decoration: none; }
+button { padding: 0.5rem 1rem; font: inherit; border: 0; border-radius: 2rem; background: var(--accent); color: var(--fond); cursor: pointer; }
+
+.entete { display: flex; justify-content: center; align-items: center; gap: 2.5rem; max-width: 56rem; margin: 0 auto; padding: 3rem 1.5rem; }
+.entete img { width: 13rem; height: 17rem; object-fit: cover; object-position: top; border-radius: 7rem 7rem 1rem 1rem; box-shadow: 0.8rem 0.8rem 0 var(--accent); }
+.entete h1 { font-size: 3.5rem; }
+.entete p { max-width: 24rem; }
+
+main { max-width: 48rem; margin: 0 auto; padding: 0 1.5rem; }
+section { margin-bottom: 3rem; }
+h2 { margin-bottom: 1rem; }
+article { padding: 1rem 1.5rem; margin-bottom: 1rem; background: var(--carte); border-left: 0.3rem solid var(--accent); border-radius: 0.5rem; }
+ul { list-style-position: inside; }
+.competences { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+.competences article { margin: 0; animation: monter 0.6s; }
+.liens { margin-bottom: 1.5rem; overflow-wrap: anywhere; }
+@keyframes monter { from { opacity: 0; transform: translateY(1rem); } to { opacity: 1; transform: none; } }
+
+form { display: flex; flex-direction: column; gap: 0.4rem; }
+input, textarea { padding: 0.7rem; font: inherit; color: var(--texte); background: var(--carte); border: 1px solid var(--accent); border-radius: 0.5rem; }
+#retour { min-height: 1.7rem; font-weight: bold; }
+footer { text-align: center; padding: 1.5rem; }
+#haut { position: fixed; right: 1rem; bottom: 1rem; }
+
+@media (max-width: 36rem) {
+  .barre { gap: 0.7rem; font-size: 0.9rem; }
+  .entete { flex-direction: column; text-align: center; }
+}

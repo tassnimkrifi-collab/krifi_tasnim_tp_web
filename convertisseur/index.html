@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur d’unités</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="carte">
+    <header>
+      <h1>Convertisseur d’unités</h1>
+    </header>
+    <form id="formulaire">
+      <label for="categorie">Catégorie</label>
+      <select id="categorie">
+        <option value="longueur">Longueur</option>
+        <option value="masse">Masse</option>
+        <option value="temperature">Température</option>
+      </select>
+      <label for="valeur">Valeur à convertir</label>
+      <input type="text" id="valeur" inputmode="decimal" autocomplete="off">
+      <label for="depart">De</label>
+      <select id="depart"></select>
+      <button type="button" id="inverser">⇅ Inverser</button>
+      <label for="arrivee">Vers</label>
+      <select id="arrivee"></select>
+    </form>
+    <p id="resultat" aria-live="polite"></p>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
